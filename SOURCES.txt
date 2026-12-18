@@ -1,0 +1,1 @@
+GIFs: Open Exercises Dataset by Laurent Wu, CC BY 4.0. Mirror: https://github.com/kiebak3r/exercise-tutorials . Upstream: https://github.com/laurentwu/open-exercises-dataset . The animations are loaded online and are not packaged in this ZIP.
